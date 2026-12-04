@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Environment variables (API 키)
+.env
+
+# Virtual environments
+.venv
+
+# 데이터 (이미지 원본, 다운로드 방법만 README에 안내)
+fitness_dataset/
+*.zip
+
+# 분석 중 만든 큰 파일
+*.npy
+*.pt
+*.pth
+
+# 노트북 임시 파일
+.ipynb_checkpoints/
+
+# 과제와 관계없는 Oxford Pet 연습 파일
+oxford_dataset/
+Oxford_Pet*.ipynb
